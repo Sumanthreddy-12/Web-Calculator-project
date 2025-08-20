@@ -1,0 +1,80 @@
+/* minor project.css */
+body {
+    background-color: #f8f9fa; /* Light gray background from Bootstrap */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 320px; /* Set a max-width for the calculator */
+}
+
+.calculator {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.calculator-screen {
+    height: 60px;
+    font-size: 2rem;
+    text-align: right;
+    background-color: #222;
+    color: #fff;
+    border: none;
+}
+
+.calculator-keys {
+    display: grid;
+    /* Create a 4x5 grid layout for the buttons */
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+/* Style for all buttons */
+.calculator-keys button {
+    height: 60px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+}
+
+/* Style for the equal button to span two columns */
+.equal-sign {
+    grid-column: span 2;
+    background-color: #f59e0b; /* A distinct color for the equal button */
+    border: none;
+    color: #fff;
+}
+
+.equal-sign:hover {
+    background-color: #e08e09;
+}
+
+/* Specific button colors for clarity */
+.operator {
+    background-color: #3f51b5;
+    border: none;
+    color: #fff;
+}
+
+.operator:hover {
+    background-color: #303f9f;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-light {
+    background-color: #e9ecef;
+    border: none;
+}
